@@ -1,0 +1,478 @@
+{
+  "venue": {
+    "name": "THE 90's HOUSE",
+    "subtitle": "CAFE & ROOM",
+    "tagline": "EAT • DRINK • RELAX",
+    "quote": "Good Food, Good Vibes Only",
+    "footerNote": "THANK YOU — VISIT AGAIN!",
+    "currency": "₹",
+    "defaultGstPercent": 5,
+    "pureVeg": true
+  },
+  "categories": [
+    {
+      "id": "pizza",
+      "name": "PIZZA",
+      "icon": "🍕",
+      "items": [
+        {
+          "id": "pizza-1",
+          "menuNumber": 1,
+          "name": "Sweet Corn Pizza",
+          "price": 89,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["sweet corn", "cheese", "pizza sauce", "crust"]
+        },
+        {
+          "id": "pizza-2",
+          "menuNumber": 2,
+          "name": "Veg Cheese Pizza",
+          "price": 99,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["vegetables", "mozzarella cheese", "onion", "capsicum", "tomato"]
+        },
+        {
+          "id": "pizza-3",
+          "menuNumber": 3,
+          "name": "Onion & Capsicum Pizza",
+          "price": 99,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["onion", "capsicum", "cheese", "herbs"]
+        },
+        {
+          "id": "pizza-4",
+          "menuNumber": 4,
+          "name": "Paneer Pizza",
+          "price": 119,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["paneer", "cottage cheese", "cheese", "pizza sauce"]
+        },
+        {
+          "id": "pizza-5",
+          "menuNumber": 5,
+          "name": "Paneer & Sweet Corn Pizza",
+          "price": 119,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["paneer", "sweet corn", "cheese", "pizza sauce"]
+        },
+        {
+          "id": "pizza-6",
+          "menuNumber": 6,
+          "name": "90s Special Pizza",
+          "price": 129,
+          "dietary": ["Veg"],
+          "isSpecial": true,
+          "ingredients": ["house special", "paneer", "sweet corn", "capsicum", "onion", "loaded cheese"]
+        },
+        {
+          "id": "pizza-7",
+          "menuNumber": 7,
+          "name": "Margherita Pizza",
+          "price": 89,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["mozzarella cheese", "classic tomato sauce", "basil", "herbs"]
+        }
+      ]
+    },
+    {
+      "id": "noodles-maggie",
+      "name": "NOODLES & MAGGIE",
+      "icon": "🍜",
+      "items": [
+        {
+          "id": "noodles-1",
+          "menuNumber": 1,
+          "name": "Plain Maggi",
+          "price": 69,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["maggi", "noodles", "classic masala"]
+        },
+        {
+          "id": "noodles-2",
+          "menuNumber": 2,
+          "name": "Veg Maggi",
+          "price": 79,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["maggi", "vegetables", "onion", "capsicum", "masala"]
+        },
+        {
+          "id": "noodles-3",
+          "menuNumber": 3,
+          "name": "Masala Cheese Maggi",
+          "price": 89,
+          "dietary": ["Veg", "Spicy"],
+          "isSpecial": true,
+          "ingredients": ["maggi", "masala", "melted cheese", "spices"]
+        },
+        {
+          "id": "noodles-4",
+          "menuNumber": 4,
+          "name": "Veg Chowmin",
+          "price": 89,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["chowmein", "hakka noodles", "cabbage", "capsicum", "soy sauce"]
+        }
+      ]
+    },
+    {
+      "id": "french-fries",
+      "name": "FRENCH FRIES",
+      "icon": "🍟",
+      "items": [
+        {
+          "id": "fries-1",
+          "menuNumber": 1,
+          "name": "Salted French Fries",
+          "price": 59,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["potato", "crispy fries", "sea salt", "ketchup"]
+        },
+        {
+          "id": "fries-2",
+          "menuNumber": 2,
+          "name": "Peri-Peri French Fries",
+          "price": 69,
+          "dietary": ["Veg", "Spicy"],
+          "isSpecial": true,
+          "ingredients": ["potato", "peri-peri seasoning", "chilli", "crispy fries"]
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": "PASTA",
+      "icon": "🍝",
+      "items": [
+        {
+          "id": "pasta-1",
+          "menuNumber": 1,
+          "name": "Red Sauce Pasta",
+          "price": 119,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["penne pasta", "arrabbiata", "tomato sauce", "herbs"]
+        },
+        {
+          "id": "pasta-2",
+          "menuNumber": 2,
+          "name": "White Sauce Pasta",
+          "price": 119,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["penne pasta", "creamy alfredo", "cheese", "garlic", "oregano"]
+        },
+        {
+          "id": "pasta-3",
+          "menuNumber": 3,
+          "name": "Italian Red Sauce Pasta",
+          "price": 139,
+          "dietary": ["Veg"],
+          "isSpecial": true,
+          "ingredients": ["pasta", "italian herbs", "rich tomato sauce", "olives", "cheese"]
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "name": "BURGERS",
+      "icon": "🍔",
+      "items": [
+        {
+          "id": "burger-1",
+          "menuNumber": 1,
+          "name": "Aloo Tikki Burger",
+          "price": 45,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["crispy aloo tikki", "potato patty", "bun", "onion", "sauce"]
+        },
+        {
+          "id": "burger-2",
+          "menuNumber": 2,
+          "name": "Peri-Peri Burger",
+          "price": 50,
+          "dietary": ["Veg", "Spicy"],
+          "isSpecial": false,
+          "ingredients": ["veg patty", "peri-peri sauce", "lettuce", "bun"]
+        },
+        {
+          "id": "burger-3",
+          "menuNumber": 3,
+          "name": "Masala Cheese Burger",
+          "price": 65,
+          "dietary": ["Veg", "Spicy"],
+          "isSpecial": true,
+          "ingredients": ["spiced patty", "cheese slice", "masala mayo", "onion", "bun"]
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "name": "SANDWICHES",
+      "icon": "🥪",
+      "items": [
+        {
+          "id": "sandwich-1",
+          "menuNumber": 1,
+          "name": "Veg Grilled Sandwich",
+          "price": 79,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["grilled bread", "cucumber", "tomato", "onion", "mint chutney"]
+        },
+        {
+          "id": "sandwich-2",
+          "menuNumber": 2,
+          "name": "Cheese Grilled Sandwich",
+          "price": 89,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["grilled bread", "melted cheese", "butter", "herbs"]
+        },
+        {
+          "id": "sandwich-3",
+          "menuNumber": 3,
+          "name": "Paneer Tikka Sandwich",
+          "price": 99,
+          "dietary": ["Veg"],
+          "isSpecial": true,
+          "ingredients": ["paneer tikka", "spiced cottage cheese", "capsicum", "grilled bread"]
+        },
+        {
+          "id": "sandwich-4",
+          "menuNumber": 4,
+          "name": "Bombay Masala Sandwich",
+          "price": 99,
+          "dietary": ["Veg", "Spicy"],
+          "isSpecial": false,
+          "ingredients": ["spiced potato", "green chutney", "onion", "sev", "grilled bread"]
+        }
+      ]
+    },
+    {
+      "id": "garlic-bread",
+      "name": "GARLIC BREAD",
+      "icon": "🧄",
+      "items": [
+        {
+          "id": "garlic-bread-1",
+          "menuNumber": 1,
+          "name": "Cheese Garlic Bread",
+          "price": 79,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["toasted bread", "garlic butter", "mozzarella cheese", "oregano", "dip"]
+        }
+      ]
+    },
+    {
+      "id": "momos",
+      "name": "MOMOS",
+      "icon": "🥟",
+      "items": [
+        {
+          "id": "momos-1",
+          "menuNumber": 1,
+          "name": "Steamed Momos",
+          "price": 79,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["steamed dumplings", "mixed vegetables", "spicy red chutney"]
+        },
+        {
+          "id": "momos-2",
+          "menuNumber": 2,
+          "name": "Fried Momos",
+          "price": 89,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["crispy fried dumplings", "vegetables", "chutney"]
+        },
+        {
+          "id": "momos-3",
+          "menuNumber": 3,
+          "name": "Steamed Paneer Momos",
+          "price": 99,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["steamed dumplings", "paneer stuffing", "herbs", "chutney"]
+        },
+        {
+          "id": "momos-4",
+          "menuNumber": 4,
+          "name": "Fried Paneer Momos",
+          "price": 119,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["crispy fried dumplings", "paneer stuffing", "chutney"]
+        },
+        {
+          "id": "momos-5",
+          "menuNumber": 5,
+          "name": "Kurkure Momos",
+          "price": 109,
+          "dietary": ["Veg", "Spicy"],
+          "isSpecial": true,
+          "ingredients": ["crunchy coated dumplings", "crispy crumb", "chaat masala", "chutney"]
+        }
+      ]
+    },
+    {
+      "id": "shakes",
+      "name": "SHAKES",
+      "icon": "🥤",
+      "items": [
+        {
+          "id": "shakes-1",
+          "menuNumber": 1,
+          "name": "Chocolate Shake",
+          "price": 109,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["chocolate", "milk", "ice cream", "cocoa syrup"]
+        },
+        {
+          "id": "shakes-2",
+          "menuNumber": 2,
+          "name": "Strawberry Shake",
+          "price": 109,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["strawberry", "milk", "ice cream", "berry crush"]
+        },
+        {
+          "id": "shakes-3",
+          "menuNumber": 3,
+          "name": "Oreo Shake",
+          "price": 99,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["oreo cookies", "chocolate", "milk", "ice cream"]
+        },
+        {
+          "id": "shakes-4",
+          "menuNumber": 4,
+          "name": "KitKat Shake",
+          "price": 109,
+          "dietary": ["Veg"],
+          "isSpecial": true,
+          "ingredients": ["kitkat wafer", "chocolate", "milk", "ice cream"]
+        },
+        {
+          "id": "shakes-5",
+          "menuNumber": 5,
+          "name": "Pineapple Shake",
+          "price": 99,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["pineapple", "milk", "ice cream"]
+        }
+      ]
+    },
+    {
+      "id": "tea-cold-coffee",
+      "name": "TEA & COLD COFFEE",
+      "icon": "☕",
+      "items": [
+        {
+          "id": "coffee-1",
+          "menuNumber": 1,
+          "name": "Hot Tea",
+          "price": 25,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["chai", "tea leaves", "milk", "ginger", "cardamom"]
+        },
+        {
+          "id": "coffee-2",
+          "menuNumber": 2,
+          "name": "Hot coffee",
+          "price": 25,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["brewed coffee", "hot milk", "froth"]
+        },
+        {
+          "id": "coffee-3",
+          "menuNumber": 3,
+          "name": "Cold coffee",
+          "price": 39,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["chilled coffee", "milk", "ice", "foam"]
+        },
+        {
+          "id": "coffee-4",
+          "menuNumber": 4,
+          "name": "Chocolate cold coffee",
+          "price": 49,
+          "dietary": ["Veg"],
+          "isSpecial": true,
+          "ingredients": ["chilled coffee", "chocolate syrup", "milk", "choco drizzle"]
+        }
+      ]
+    },
+    {
+      "id": "mocktails",
+      "name": "MOCKTAILS",
+      "icon": "🍹",
+      "items": [
+        {
+          "id": "mocktail-1",
+          "menuNumber": 1,
+          "name": "Mint Mojito",
+          "price": 79,
+          "dietary": ["Veg"],
+          "isSpecial": true,
+          "ingredients": ["fresh mint", "lime", "soda", "ice", "sugar syrup"]
+        },
+        {
+          "id": "mocktail-2",
+          "menuNumber": 2,
+          "name": "Blue Lagoon",
+          "price": 89,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["blue curacao", "lemon", "soda", "mint", "ice"]
+        },
+        {
+          "id": "mocktail-3",
+          "menuNumber": 3,
+          "name": "Water Lemon Mojito",
+          "price": 89,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["watermelon", "lemon", "mint", "soda", "ice"]
+        },
+        {
+          "id": "mocktail-4",
+          "menuNumber": 4,
+          "name": "Fresh Lime Soda",
+          "price": 79,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["fresh lime", "sparkling soda", "sweet", "salted", "ice"]
+        },
+        {
+          "id": "mocktail-5",
+          "menuNumber": 5,
+          "name": "Fresh Lime Water",
+          "price": 79,
+          "dietary": ["Veg"],
+          "isSpecial": false,
+          "ingredients": ["fresh lime", "chilled water", "lemon", "refreshing"]
+        }
+      ]
+    }
+  ]
+}
